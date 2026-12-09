@@ -41,7 +41,7 @@
     "commitlint": "21.3.0",
     "glob": "13.0.7",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "nock": "15.0.7",
     "tsmatchers": "6.0.2",
     "typescript": "npm:@typescript/typescript6@6.0.2"
